@@ -32,14 +32,14 @@
   </scm>
 
   <properties>
-    <scalecube-cluster.version>2.7.15</scalecube-cluster.version>
-    <scalecube-services.version>2.13.38</scalecube-services.version>
-    <scalecube-security.version>1.1.20</scalecube-security.version>
-    <scalecube-config.version>0.5.11</scalecube-config.version>
-    <scalecube-metrics.version>0.1.20</scalecube-metrics.version>
-    <scalecube-reports.version>0.1.8</scalecube-reports.version>
-    <scalecube-test-support.version>0.1.15</scalecube-test-support.version>
-    <scalecube-artifacts.version>0.1.10</scalecube-artifacts.version>
+    <scalecube-cluster.version>2.7.16-rc1</scalecube-cluster.version>
+    <scalecube-services.version>2.13.39-rc1</scalecube-services.version>
+    <scalecube-security.version>1.1.21-rc1</scalecube-security.version>
+    <scalecube-config.version>0.5.12-rc1</scalecube-config.version>
+    <scalecube-metrics.version>0.1.21-rc1</scalecube-metrics.version>
+    <scalecube-reports.version>0.1.9-rc1</scalecube-reports.version>
+    <scalecube-test-support.version>0.1.16-rc1</scalecube-test-support.version>
+    <scalecube-artifacts.version>0.1.11-rc1</scalecube-artifacts.version>
 
     <distributionManagement.url>https://maven.pkg.github.com/scalecube/scalecube-bom
     </distributionManagement.url>
