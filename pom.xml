@@ -33,7 +33,7 @@
 
   <properties>
     <scalecube-cluster.version>2.7.16</scalecube-cluster.version>
-    <scalecube-services.version>2.13.39-rc1</scalecube-services.version>
+    <scalecube-services.version>2.13.39</scalecube-services.version>
     <scalecube-security.version>1.1.21</scalecube-security.version>
     <scalecube-config.version>0.5.12</scalecube-config.version>
     <scalecube-metrics.version>0.1.21</scalecube-metrics.version>
